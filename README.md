@@ -1,209 +1,144 @@
- <!-- Replace LinkedIn and email placeholders before publishing -->
+<!-- Replace YOUR-LINKEDIN and YOUR-EMAIL before publishing -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hadi%20Mostafa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20%7C%20Artificial%20Intelligence%20%7C%20Research&descAlignY=58&descSize=16"/>
+<img src="./assets/banner.svg" width="100%" alt="Hadi Mostafa pixel-art banner"/>
 
-# Hi, I'm Hadi Mostafa 👋
-
-### Computer Engineering Student | AI & Machine Learning Researcher | Developer
-
-*Building intelligent systems through research, engineering, and practical innovation.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadi-mostafa-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Engineering student at **Beirut Arab University (BAU)** with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and intelligent system development.
-
-My work combines academic research with hands-on engineering, focusing on developing practical, efficient, and interpretable solutions to real-world problems.
-
-I have contributed to **two research papers published in IEEE Xplore**, covering interpretable AI for online education and privacy-preserving Federated Learning for medical image analysis.
-
-### 🔬 Research Interests
-
-- Artificial Intelligence & Machine Learning
-- Deep Learning & Computer Vision
-- Federated Learning & Privacy-Preserving AI
-- Interpretable & Explainable AI
-- Data Science & Intelligent Systems
-- Robotics & Embedded Systems
-
-### 🎯 What I Focus On
-
-- Developing AI-powered applications and intelligent solutions.
-- Researching practical and interpretable machine learning approaches.
-- Building embedded systems and hardware-software integrations.
-- Exploring new technologies and continuously improving my engineering skills.
-
----
-
-## 🚀 Featured Projects
-
-### 1. EngageSense AI — Interpretable Student Engagement Detection
-
-An interpretable, rule-based AI framework designed to estimate student engagement in online learning environments.
-
-- Uses Dlib for head-pose estimation.
-- Uses MediaPipe for eye-gaze analysis.
-- Classifies engagement into three levels: Engaged, Partially Engaged, and Not Engaged.
-- Evaluated using 1,000 manually annotated frames.
-- Achieved 82.2% accuracy and approximately 25 FPS on CPU.
-- Published research work in IEEE Xplore.
-
-**Technologies:** Python, OpenCV, Dlib, MediaPipe, Computer Vision.
-
-### 2. Interpretable Federated Learning for Pneumonia Detection
-
-A privacy-preserving medical AI research project exploring Federated Learning for pneumonia detection without requiring centralized sharing of raw medical data.
-
-- Explores decentralized model training.
-- Focuses on privacy-preserving medical image analysis.
-- Investigates interpretable AI approaches in healthcare.
-- Research originated during my final-year project.
-- Published in IEEE Xplore.
-
-**Focus:** Federated Learning, Medical AI, Machine Learning, Healthcare.
-
-### 3. Smart Door Security System with Face Recognition
-
-An intelligent security system combining computer vision, embedded hardware, and remote notifications.
-
-- Face recognition using OpenCV.
-- ESP8266-based hardware integration.
-- MQTT communication.
-- Telegram Bot notifications.
-- Automated security monitoring.
-
-**Technologies:** Python, OpenCV, ESP8266, MQTT.
-
-### 4. Autonomous Waste Collection & Sorting Robot
-
-An ongoing robotics project combining computer vision, embedded systems, autonomous mobility, and robotic manipulation.
-
-- ESP32-S3-based controller and camera.
-- Four-wheel-drive mobile platform.
-- Robotic arm and gripper.
-- Ultrasonic and laser distance sensors.
-- Automated collection and sorting workflow.
-
-**Technologies:** ESP32-S3, Embedded C/C++, Robotics, Sensors, Computer Vision.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,php&perline=7" />
-</p>
-
-### AI, Machine Learning & Computer Vision
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=opencv,python&perline=7" />
-</p>
-
-- Machine Learning
-- Computer Vision
-- Federated Learning
-- Interpretable AI
-- Data Analysis
-- Model Evaluation
-- OpenCV, Dlib & MediaPipe
-
-### Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&perline=7" />
-</p>
-
-### Backend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express&perline=7" />
-</p>
-
-### Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=7" />
-</p>
-
-### Embedded Systems & Engineering
-
-- ESP32 / ESP8266
-- PIC16F877A
-- 8085 Microprocessor
-- Sensors & Actuators
-- Robotics & Motor Control
-- MATLAB
-
-### Cloud, DevOps & Development Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,linux,git,github,vscode,figma,postman,webpack,vite&perline=7" />
-</p>
-
----
-
-## 📚 Research & Publications
-
-My research interests focus on developing practical AI systems that balance performance, interpretability, and real-world applicability.
-
-**Selected research contributions:**
-
-| Research Area | Contribution |
-|---|---|
-| Interpretable AI | Engagement detection in online education |
-| Federated Learning | Privacy-preserving pneumonia detection |
-
-Both research papers are published and available through **IEEE Xplore**.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadi-mostafa-27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=hadi-mostafa-27&theme=tokyonight&hide_border=true" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Computer+Engineering+@+Beirut+Arab+University;2+papers+published+on+IEEE+Xplore;AI+%7C+Computer+Vision+%7C+Federated+Learning;Robots%2C+sensors+and+smart+systems" alt="Typing animation"/></a>
 
 <br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadi-mostafa-27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+[![GitHub](https://img.shields.io/badge/GitHub-hadi--mostafa--27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadi-mostafa-27)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![IEEE](https://img.shields.io/badge/IEEE%20Xplore-2%20Papers-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/)
 
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadi-mostafa-27&theme=tokyo-night&hide_border=true" />
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
----
+## 🎮 PLAYER 1 — HADI
 
-## 🏆 GitHub Achievements
+```text
+╔══════════════════════════════════════════════════════════╗
+║  CLASS ........ Computer Engineer                        ║
+║  GUILD ........ Beirut Arab University (BAU)             ║
+║  SPECIALTY .... AI / ML / Computer Vision / Embedded     ║
+║  ACHIEVEMENT .. 2x IEEE Xplore publications              ║
+║  CURRENT QUEST  Autonomous waste sorting robot           ║
+║  MOTTO ........ Research. Build. Innovate. Repeat.       ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+I build intelligent systems where **research meets hardware**: practical, efficient and *interpretable* solutions to real-world problems. My work spans machine learning papers, computer vision pipelines, and robots that actually move.
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## 🕹️ SELECT YOUR PROJECT
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=hadi-mostafa-27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" width="100%" />
+<table>
+<tr>
+<td align="center"><img src="./assets/card-engagesense.svg" width="480" alt="EngageSense AI"/></td>
+<td align="center"><img src="./assets/card-federated.svg" width="480" alt="Federated Learning for Pneumonia Detection"/></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/card-door.svg" width="480" alt="Smart Door Security System"/></td>
+<td align="center"><img src="./assets/card-robot.svg" width="480" alt="Autonomous Waste Collection and Sorting Robot"/></td>
+</tr>
+</table>
 
 </div>
 
----
+<details>
+<summary><b>📖 Read the full project details</b></summary>
+<br/>
 
-## 🤝 Let's Connect
+### 👁️ EngageSense AI — Interpretable Student Engagement Detection
+A rule-based, explainable framework that estimates engagement in online classes.
+- Head-pose estimation with **Dlib** and eye-gaze analysis with **MediaPipe**
+- Three levels: `Engaged` · `Partially Engaged` · `Not Engaged`
+- Evaluated on **1,000 manually annotated frames**: **82.2% accuracy** at about **25 FPS on CPU**
+- 📄 Published on IEEE Xplore
 
-I'm always interested in connecting with developers, researchers, engineers, and people working on innovative technology.
+### 🫁 Interpretable Federated Learning for Pneumonia Detection
+Privacy-preserving medical AI that trains across institutions **without centralizing raw patient data**.
+- Decentralized model training and privacy-preserving image analysis
+- Interpretability methods for trustworthy healthcare AI
+- Grew out of my final-year project
+- 📄 Published on IEEE Xplore
 
-Whether it's AI research, collaborative projects, software development, or new engineering opportunities, I'm open to meaningful collaborations.
+### 🚪 Smart Door Security System
+A door that recognizes faces and tells you who's there.
+- Face recognition with **OpenCV**
+- **ESP8266** hardware integration over **MQTT**
+- Instant **Telegram Bot** notifications and automated monitoring
+
+### 🤖 Autonomous Waste Collection & Sorting Robot *(in progress)*
+Computer vision + embedded systems + mobility + manipulation.
+- **ESP32-S3** controller and camera
+- Four-wheel-drive platform, robotic arm and gripper
+- Ultrasonic and laser distance sensors
+- Automated collect-and-sort workflow
+
+</details>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## 🧰 INVENTORY
+
+<div align="center">
+
+| 🧠 AI & Vision | 💻 Languages | 🌐 Web | 🗄️ Databases |
+|:---:|:---:|:---:|:---:|
+| ![OpenCV](https://skillicons.dev/icons?i=opencv,python) | ![Languages](https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,php&perline=7) | ![Web](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,nodejs,express&perline=8) | ![DB](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=5) |
+
+| 🔌 Embedded & Hardware | ☁️ DevOps & Tools |
+|:---:|:---:|
+| ESP32 · ESP8266 · PIC16F877A · 8085 · MATLAB · Sensors · Motor Control | ![Tools](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,linux,git,github,vscode,figma,postman,vite&perline=7) |
+
+</div>
+
+**Also:** Machine Learning · Federated Learning · Interpretable AI · Data Analysis · Model Evaluation · Dlib · MediaPipe
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## 📚 RESEARCH LOG
+
+| 🔬 Area | 🏆 Contribution | 📍 Where |
+|---|---|---|
+| Interpretable AI | Engagement detection in online education | IEEE Xplore |
+| Federated Learning | Privacy-preserving pneumonia detection | IEEE Xplore |
+
+**Interests:** Deep Learning · Computer Vision · Federated Learning · Explainable AI · Data Science · Robotics & Embedded Systems
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## 📊 STATS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadi-mostafa-27&show_icons=true&theme=synthwave&hide_border=true&rank_icon=github&bg_color=0b1020" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=hadi-mostafa-27&theme=synthwave&hide_border=true&background=0b1020" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadi-mostafa-27&layout=compact&theme=synthwave&hide_border=true&langs_count=8&bg_color=0b1020" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadi-mostafa-27&theme=synthwave&hide_border=true&bg_color=0b1020&color=00f5d4&line=f15bb5&point=fee440" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/hadi-mostafa-27/hadi-mostafa-27/output/github-snake-dark.svg" width="95%" alt="Contribution snake"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=hadi-mostafa-27&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=6" width="100%" />
+
+</div>
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+
+## 🤝 CO-OP MODE
+
+Open to collaborations on AI research, embedded and robotics builds, and ambitious engineering projects. **Press start to connect.**
 
 <div align="center">
 
@@ -211,8 +146,7 @@ Whether it's AI research, collaborative projects, software development, or new e
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:YOUR-EMAIL)
 
-### "Research. Build. Innovate. Repeat."
+### `> Research. Build. Innovate. Repeat._`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
