@@ -1,57 +1,218 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Hadi Mostafa</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hadi-mostafa-27"><img src="https://www.gitskins.com/api/section/stats?username=hadi-mostafa-27&theme=github-dark&mode=dark" alt="hadi-mostafa-27's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=hadi-mostafa-27&theme=nightowl&hide_border=true&cache_seconds=86400" alt="hadi-mostafa-27's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hadi-mostafa-27&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hadi-mostafa-27&theme=github-dark&mode=dark" alt="Hadi Mostafa's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hadi-mostafa-27&theme=github-dark&mode=dark" alt="hadi-mostafa-27's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=hadi-mostafa-27&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=hadi-mostafa-27&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=hadi-mostafa-27&theme=github-dark&mode=dark" />
-</picture>
+ <!-- Replace LinkedIn and email placeholders before publishing -->
 
 <div align="center">
-  <!---->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hadi%20Mostafa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20%7C%20Artificial%20Intelligence%20%7C%20Research&descAlignY=58&descSize=16"/>
+
+# Hi, I'm Hadi Mostafa 👋
+
+### Computer Engineering Student | AI & Machine Learning Researcher | Developer
+
+*Building intelligent systems through research, engineering, and practical innovation.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadi-mostafa-27)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+
 </div>
 
-<p align="center"><sub>Hadi Mostafa · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hadi-mostafa-27">GitSkins</a></sub></p>
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Engineering student at **Beirut Arab University (BAU)** with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and intelligent system development.
+
+My work combines academic research with hands-on engineering, focusing on developing practical, efficient, and interpretable solutions to real-world problems.
+
+I have contributed to **two research papers published in IEEE Xplore**, covering interpretable AI for online education and privacy-preserving Federated Learning for medical image analysis.
+
+### 🔬 Research Interests
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Computer Vision
+- Federated Learning & Privacy-Preserving AI
+- Interpretable & Explainable AI
+- Data Science & Intelligent Systems
+- Robotics & Embedded Systems
+
+### 🎯 What I Focus On
+
+- Developing AI-powered applications and intelligent solutions.
+- Researching practical and interpretable machine learning approaches.
+- Building embedded systems and hardware-software integrations.
+- Exploring new technologies and continuously improving my engineering skills.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. EngageSense AI — Interpretable Student Engagement Detection
+
+An interpretable, rule-based AI framework designed to estimate student engagement in online learning environments.
+
+- Uses Dlib for head-pose estimation.
+- Uses MediaPipe for eye-gaze analysis.
+- Classifies engagement into three levels: Engaged, Partially Engaged, and Not Engaged.
+- Evaluated using 1,000 manually annotated frames.
+- Achieved 82.2% accuracy and approximately 25 FPS on CPU.
+- Published research work in IEEE Xplore.
+
+**Technologies:** Python, OpenCV, Dlib, MediaPipe, Computer Vision.
+
+### 2. Interpretable Federated Learning for Pneumonia Detection
+
+A privacy-preserving medical AI research project exploring Federated Learning for pneumonia detection without requiring centralized sharing of raw medical data.
+
+- Explores decentralized model training.
+- Focuses on privacy-preserving medical image analysis.
+- Investigates interpretable AI approaches in healthcare.
+- Research originated during my final-year project.
+- Published in IEEE Xplore.
+
+**Focus:** Federated Learning, Medical AI, Machine Learning, Healthcare.
+
+### 3. Smart Door Security System with Face Recognition
+
+An intelligent security system combining computer vision, embedded hardware, and remote notifications.
+
+- Face recognition using OpenCV.
+- ESP8266-based hardware integration.
+- MQTT communication.
+- Telegram Bot notifications.
+- Automated security monitoring.
+
+**Technologies:** Python, OpenCV, ESP8266, MQTT.
+
+### 4. Autonomous Waste Collection & Sorting Robot
+
+An ongoing robotics project combining computer vision, embedded systems, autonomous mobility, and robotic manipulation.
+
+- ESP32-S3-based controller and camera.
+- Four-wheel-drive mobile platform.
+- Robotic arm and gripper.
+- Ultrasonic and laser distance sensors.
+- Automated collection and sorting workflow.
+
+**Technologies:** ESP32-S3, Embedded C/C++, Robotics, Sensors, Computer Vision.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,php&perline=7" />
+</p>
+
+### AI, Machine Learning & Computer Vision
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=opencv,python&perline=7" />
+</p>
+
+- Machine Learning
+- Computer Vision
+- Federated Learning
+- Interpretable AI
+- Data Analysis
+- Model Evaluation
+- OpenCV, Dlib & MediaPipe
+
+### Frontend Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&perline=7" />
+</p>
+
+### Backend Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express&perline=7" />
+</p>
+
+### Databases
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=7" />
+</p>
+
+### Embedded Systems & Engineering
+
+- ESP32 / ESP8266
+- PIC16F877A
+- 8085 Microprocessor
+- Sensors & Actuators
+- Robotics & Motor Control
+- MATLAB
+
+### Cloud, DevOps & Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,linux,git,github,vscode,figma,postman,webpack,vite&perline=7" />
+</p>
+
+---
+
+## 📚 Research & Publications
+
+My research interests focus on developing practical AI systems that balance performance, interpretability, and real-world applicability.
+
+**Selected research contributions:**
+
+| Research Area | Contribution |
+|---|---|
+| Interpretable AI | Engagement detection in online education |
+| Federated Learning | Privacy-preserving pneumonia detection |
+
+Both research papers are published and available through **IEEE Xplore**.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadi-mostafa-27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=hadi-mostafa-27&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadi-mostafa-27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadi-mostafa-27&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=hadi-mostafa-27&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, researchers, engineers, and people working on innovative technology.
+
+Whether it's AI research, collaborative projects, software development, or new engineering opportunities, I'm open to meaningful collaborations.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hadi-mostafa-27)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:YOUR-EMAIL)
+
+### "Research. Build. Innovate. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+
+</div>
