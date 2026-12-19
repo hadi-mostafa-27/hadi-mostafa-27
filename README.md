@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Hadi Mostafa pixel-art banner"/>
+<h1><a href="https://hadi-mostafa-27.github.io/">Hadi Mostafa</a></h1>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Computer+Engineering+@+Beirut+Arab+University;2+papers+published+on+IEEE+Xplore;AI+%7C+Computer+Vision+%7C+Federated+Learning;Embedded+systems+and+smart+sensors" alt="Typing animation"/></a>
 
@@ -12,7 +12,7 @@
 [![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://hadi-mostafa-27.github.io/#contact)
 [![IEEE](https://img.shields.io/badge/IEEE%20Xplore-2%20Papers-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/)
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<hr/>
 
 </div>
 
@@ -30,7 +30,7 @@
 
 I study interpretable machine learning for medical imaging and build computer vision systems that connect cameras to embedded hardware.
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<hr/>
 
 ## 🕹️ SELECT YOUR PROJECT
 
@@ -38,13 +38,13 @@ I study interpretable machine learning for medical imaging and build computer vi
 
 <table>
 <tr>
-<td align="center"><img src="./assets/card-engagesense.svg" width="480" alt="EngageSense AI"/></td>
-<td align="center"><img src="./assets/card-federated.svg" width="480" alt="Federated Learning for Pneumonia Detection"/></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="./assets/card-door.svg" width="480" alt="Smart Door Security System"/></td>
+<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/Student-Engagement-Detection-System-using-Head-pose-and-Eye-Gaze-"><img src="https://hadi-mostafa-27.github.io/assets/engage.webp" width="290" alt="EngageSense AI"/><br/><b>EngageSense AI</b></a></td>
+<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/health-ai-federated-learning-client"><img src="https://hadi-mostafa-27.github.io/assets/federated.webp" width="290" alt="Federated pneumonia detection"/><br/><b>Federated pneumonia detection</b></a></td>
+<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/Smart-Door-Security-System"><img src="https://hadi-mostafa-27.github.io/assets/projects/door.webp" width="290" alt="Smart door security"/><br/><b>Smart door security</b></a></td>
 </tr>
 </table>
+
+<a href="https://hadi-mostafa-27.github.io/#projects"><b>Explore all projects on my portfolio →</b></a>
 
 </div>
 
@@ -74,7 +74,7 @@ A door that recognizes faces and tells you who's there.
 
 </details>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<hr/>
 
 ## 🧰 INVENTORY
 
@@ -92,7 +92,7 @@ A door that recognizes faces and tells you who's there.
 
 **Also:** Machine Learning · Federated Learning · Interpretable AI · Data Analysis · Model Evaluation · Dlib · MediaPipe
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<hr/>
 
 ## 📚 RESEARCH LOG
 
@@ -103,7 +103,7 @@ A door that recognizes faces and tells you who's there.
 
 **Interests:** Deep Learning · Computer Vision · Federated Learning · Explainable AI · Data Science · Robotics & Embedded Systems
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<hr/>
 
 ## 📊 STATS
 
@@ -124,7 +124,7 @@ A door that recognizes faces and tells you who's there.
 
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+<hr/>
 
 ## 🤝 CO-OP MODE
 
