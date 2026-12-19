@@ -1,16 +1,15 @@
-<!-- Replace YOUR-LINKEDIN and YOUR-EMAIL before publishing -->
-
 <div align="center">
 
 <img src="./assets/banner.svg" width="100%" alt="Hadi Mostafa pixel-art banner"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Computer+Engineering+@+Beirut+Arab+University;2+papers+published+on+IEEE+Xplore;AI+%7C+Computer+Vision+%7C+Federated+Learning;Robots%2C+sensors+and+smart+systems" alt="Typing animation"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Computer+Engineering+@+Beirut+Arab+University;2+papers+published+on+IEEE+Xplore;AI+%7C+Computer+Vision+%7C+Federated+Learning;Embedded+systems+and+smart+sensors" alt="Typing animation"/></a>
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-174EFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://hadi-mostafa-27.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-hadi--mostafa--27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadi-mostafa-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://hadi-mostafa-27.github.io/#contact)
 [![IEEE](https://img.shields.io/badge/IEEE%20Xplore-2%20Papers-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/)
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -25,12 +24,11 @@
 ║  GUILD ........ Beirut Arab University (BAU)             ║
 ║  SPECIALTY .... AI / ML / Computer Vision / Embedded     ║
 ║  ACHIEVEMENT .. 2x IEEE Xplore publications              ║
-║  CURRENT QUEST  Autonomous waste sorting robot           ║
 ║  MOTTO ........ Research. Build. Innovate. Repeat.       ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
-I build intelligent systems where **research meets hardware**: practical, efficient and *interpretable* solutions to real-world problems. My work spans machine learning papers, computer vision pipelines, and robots that actually move.
+I study interpretable machine learning for medical imaging and build computer vision systems that connect cameras to embedded hardware.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
@@ -44,8 +42,7 @@ I build intelligent systems where **research meets hardware**: practical, effici
 <td align="center"><img src="./assets/card-federated.svg" width="480" alt="Federated Learning for Pneumonia Detection"/></td>
 </tr>
 <tr>
-<td align="center"><img src="./assets/card-door.svg" width="480" alt="Smart Door Security System"/></td>
-<td align="center"><img src="./assets/card-robot.svg" width="480" alt="Autonomous Waste Collection and Sorting Robot"/></td>
+<td colspan="2" align="center"><img src="./assets/card-door.svg" width="480" alt="Smart Door Security System"/></td>
 </tr>
 </table>
 
@@ -74,13 +71,6 @@ A door that recognizes faces and tells you who's there.
 - Face recognition with **OpenCV**
 - **ESP8266** hardware integration over **MQTT**
 - Instant **Telegram Bot** notifications and automated monitoring
-
-### 🤖 Autonomous Waste Collection & Sorting Robot *(in progress)*
-Computer vision + embedded systems + mobility + manipulation.
-- **ESP32-S3** controller and camera
-- Four-wheel-drive platform, robotic arm and gripper
-- Ultrasonic and laser distance sensors
-- Automated collect-and-sort workflow
 
 </details>
 
@@ -143,8 +133,8 @@ Open to collaborations on AI research, embedded and robotics builds, and ambitio
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hadi-mostafa-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](https://hadi-mostafa-27.github.io/#contact)
 
 ### `> Research. Build. Innovate. Repeat._`
 
