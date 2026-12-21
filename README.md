@@ -1,142 +1,84 @@
-<div align="center">
+<a href="https://hadi-mostafa-27.github.io/"><img src="./assets/beirut.svg" width="100%" alt="Hadi Mostafa · Computer engineering and AI research · Beirut, Lebanon" /></a>
 
-<h1><a href="https://hadi-mostafa-27.github.io/">Hadi Mostafa</a></h1>
+<p align="center">
+  <a href="https://hadi-mostafa-27.github.io/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hadi-mostafa-a97bb6365/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://hadi-mostafa-27.github.io/Hadi-Mostafa-CV.pdf">Academic CV</a> &nbsp;·&nbsp;
+  <a href="https://hadi-mostafa-27.github.io/#contact">Contact</a>
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Computer+Engineering+@+Beirut+Arab+University;2+papers+published+on+IEEE+Xplore;AI+%7C+Computer+Vision+%7C+Federated+Learning;Embedded+systems+and+smart+sensors" alt="Typing animation"/></a>
+I’m **Hadi**, a computer engineering student at **Beirut Arab University**. I study federated learning for medical imaging and build computer vision prototypes with embedded hardware.
 
-<br/>
+## <img src="./assets/papers.svg" width="29" alt="" /> Research
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-174EFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://hadi-mostafa-27.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-hadi--mostafa--27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadi-mostafa-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://hadi-mostafa-27.github.io/#contact)
-[![IEEE](https://img.shields.io/badge/IEEE%20Xplore-2%20Papers-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/)
-
-<hr/>
-
-</div>
-
-## 🎮 PLAYER 1 — HADI
-
-```text
-╔══════════════════════════════════════════════════════════╗
-║  CLASS ........ Computer Engineer                        ║
-║  GUILD ........ Beirut Arab University (BAU)             ║
-║  SPECIALTY .... AI / ML / Computer Vision / Embedded     ║
-║  ACHIEVEMENT .. 2x IEEE Xplore publications              ║
-║  MOTTO ........ Research. Build. Innovate. Repeat.       ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-I study interpretable machine learning for medical imaging and build computer vision systems that connect cameras to embedded hardware.
-
-<hr/>
-
-## 🕹️ SELECT YOUR PROJECT
-
-<div align="center">
+My coauthors and I published two papers at **IEEE ICONET 2026**.
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/Student-Engagement-Detection-System-using-Head-pose-and-Eye-Gaze-"><img src="https://hadi-mostafa-27.github.io/assets/engage.webp" width="290" alt="EngageSense AI"/><br/><b>EngageSense AI</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/health-ai-federated-learning-client"><img src="https://hadi-mostafa-27.github.io/assets/federated.webp" width="290" alt="Federated pneumonia detection"/><br/><b>Federated pneumonia detection</b></a></td>
-<td align="center" width="33%"><a href="https://github.com/hadi-mostafa-27/Smart-Door-Security-System"><img src="https://hadi-mostafa-27.github.io/assets/projects/door.webp" width="290" alt="Smart door security"/><br/><b>Smart door security</b></a></td>
+<td width="28%"><a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><img src="./assets/federated.webp" width="100%" alt="Illustration of lungs and a distributed network" /></a></td>
+<td>
+<strong>Federated learning for pneumonia detection</strong>
+<p>Can hospitals train a shared model while keeping X-rays local? We compared FedAvg and FedProx across simulated hospitals. Training together outperformed training at each hospital alone.</p>
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><strong>Read paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/health-ai-federated-learning-client">Code</a>
+</td>
+</tr>
+<tr>
+<td width="28%"><a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><img src="./assets/engage.webp" width="100%" alt="Illustration of gaze tracking landmarks" /></a></td>
+<td>
+<strong>EngageSense AI</strong>
+<p>We used head pose and gaze to estimate visible signs of engagement. Our rules matched human labels on <strong>82.2% of 1,000 frames</strong> and ran at about <strong>25 FPS</strong> on a CPU.</p>
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><strong>Read paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/Student-Engagement-Detection-System-using-Head-pose-and-Eye-Gaze-">Code</a>
+</td>
 </tr>
 </table>
 
-<a href="https://hadi-mostafa-27.github.io/#projects"><b>Explore all projects on my portfolio →</b></a>
+## <img src="./assets/projects.svg" width="30" alt="" /> Selected projects
 
-</div>
+<a href="https://hadi-mostafa-27.github.io/VisuLang-a-visual-compiler-prototype-/"><img src="./assets/visulang.svg" width="100%" alt="Open VisuLang, an interactive compiler playground. The syntax tree shows why x + y * 2 gives 25 when x is 5 and y is 10." /></a>
+
+**[VisuLang](https://hadi-mostafa-27.github.io/VisuLang-a-visual-compiler-prototype-/)** is a visual compiler for MiniLang. Change `5` to `42` in the first line, click **Compile & Run**, then open **Tokens** to see how the lexer reads your edit. [View source](https://github.com/hadi-mostafa-27/VisuLang-a-visual-compiler-prototype-)
+
+| Project | What it does |
+| :--- | :--- |
+| **[DriveSafe](https://github.com/hadi-mostafa-27/DriveSafe)** | Detects phone use, prolonged eye closure and changes in head pose. MQTT sends alerts to an ESP32 that drives a buzzer and LED. |
+| **[SignBridge](https://github.com/hadi-mostafa-27/SignBridge)** | Turns ASL fingerspelling into text and matches spoken or typed words to a library of sign clips. |
+| **[CogniCheck](https://github.com/hadi-mostafa-27/cognicheck)** | Flags contradictory memories in conversations with AI game characters and measures how often a language model needs to intervene. |
+| **[Smart Door](https://github.com/hadi-mostafa-27/Smart-Door-Security-System)** | Uses OpenCV and an ESP8266 to notify you on Telegram when someone arrives at the door. |
+
+**[Explore all 17 projects ↗](https://hadi-mostafa-27.github.io/#projects)**
+
+## <img src="./assets/experience.svg" width="28" alt="" /> Experience
+
+- **Huawei Lebanon · AI and security intern, 2026** — Completed Huawei ICT Academy’s HCIA-AI and HCIA-Security courses in machine learning and network security.
+- **Beirut Arab University · Research intern, 2025** — Co-developed a healthcare digital twin for three simulated hospitals. I added interactive 3D organ models and an AI assistant that answers questions about patient records.
 
 <details>
-<summary><b>📖 Read the full project details</b></summary>
-<br/>
+<summary><strong>Tools I use</strong></summary>
 
-### 👁️ EngageSense AI — Interpretable Student Engagement Detection
-A rule-based, explainable framework that estimates engagement in online classes.
-- Head-pose estimation with **Dlib** and eye-gaze analysis with **MediaPipe**
-- Three levels: `Engaged` · `Partially Engaged` · `Not Engaged`
-- Evaluated on **1,000 manually annotated frames**: **82.2% accuracy** at about **25 FPS on CPU**
-- 📄 Published on IEEE Xplore
-
-### 🫁 Interpretable Federated Learning for Pneumonia Detection
-Privacy-preserving medical AI that trains across institutions **without centralizing raw patient data**.
-- Decentralized model training and privacy-preserving image analysis
-- Interpretability methods for trustworthy healthcare AI
-- Grew out of my final-year project
-- 📄 Published on IEEE Xplore
-
-### 🚪 Smart Door Security System
-A door that recognizes faces and tells you who's there.
-- Face recognition with **OpenCV**
-- **ESP8266** hardware integration over **MQTT**
-- Instant **Telegram Bot** notifications and automated monitoring
+| Area | Tools |
+| :--- | :--- |
+| Machine learning | Python, PyTorch, OpenCV, MediaPipe, Dlib, YOLO, Grad-CAM |
+| Embedded systems | C, C++, VHDL, Assembly, ESP32, ESP8266, MQTT |
+| Applications | FastAPI, PySide6, TypeScript, React, Node.js |
+| Data and infrastructure | PostgreSQL, MySQL, MongoDB, Docker, Git, Linux |
 
 </details>
 
-<hr/>
+<details>
+<summary><strong>Selected certifications</strong></summary>
 
-## 🧰 INVENTORY
+- [AI for Medicine](https://www.coursera.org/account/accomplishments/specialization/certificate/Y2X9VBTNK99N) · DeepLearning.AI
+- [Generative AI with Large Language Models](https://www.coursera.org/account/accomplishments/records/L6ACBP1NZ8SX) · DeepLearning.AI
+- [AI for Good](https://www.coursera.org/account/accomplishments/specialization/certificate/8M146F0A162S) · DeepLearning.AI
 
-<div align="center">
+[See all credentials on LinkedIn](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/details/certifications/)
 
-| 🧠 AI & Vision | 💻 Languages | 🌐 Web | 🗄️ Databases |
-|:---:|:---:|:---:|:---:|
-| ![OpenCV](https://skillicons.dev/icons?i=opencv,python) | ![Languages](https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,php&perline=7) | ![Web](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,nodejs,express&perline=8) | ![DB](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&perline=5) |
+</details>
 
-| 🔌 Embedded & Hardware | ☁️ DevOps & Tools |
-|:---:|:---:|
-| ESP32 · ESP8266 · PIC16F877A · 8085 · MATLAB · Sensors · Motor Control | ![Tools](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins,linux,git,github,vscode,figma,postman,vite&perline=7) |
+---
 
-</div>
-
-**Also:** Machine Learning · Federated Learning · Interpretable AI · Data Analysis · Model Evaluation · Dlib · MediaPipe
-
-<hr/>
-
-## 📚 RESEARCH LOG
-
-| 🔬 Area | 🏆 Contribution | 📍 Where |
-|---|---|---|
-| Interpretable AI | Engagement detection in online education | IEEE Xplore |
-| Federated Learning | Privacy-preserving pneumonia detection | IEEE Xplore |
-
-**Interests:** Deep Learning · Computer Vision · Federated Learning · Explainable AI · Data Science · Robotics & Embedded Systems
-
-<hr/>
-
-## 📊 STATS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadi-mostafa-27&show_icons=true&theme=synthwave&hide_border=true&rank_icon=github&bg_color=0b1020" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=hadi-mostafa-27&theme=synthwave&hide_border=true&background=0b1020" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadi-mostafa-27&layout=compact&theme=synthwave&hide_border=true&langs_count=8&bg_color=0b1020" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadi-mostafa-27&theme=synthwave&hide_border=true&bg_color=0b1020&color=00f5d4&line=f15bb5&point=fee440" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/hadi-mostafa-27/hadi-mostafa-27/output/github-snake-dark.svg" width="95%" alt="Contribution snake"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=hadi-mostafa-27&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=6" width="100%" />
-
-</div>
-
-<hr/>
-
-## 🤝 CO-OP MODE
-
-Open to collaborations on AI research, embedded and robotics builds, and ambitious engineering projects. **Press start to connect.**
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hadi-mostafa-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](https://hadi-mostafa-27.github.io/#contact)
-
-### `> Research. Build. Innovate. Repeat._`
-
-
-</div>
+<p align="center">
+  <img src="./assets/heart.svg" width="23" alt="" /> &nbsp;<strong>Co-op mode</strong><br />
+  I’m open to graduate research in medical AI and collaborations on embedded vision.<br />
+  <a href="https://hadi-mostafa-27.github.io/#contact"><strong>Get in touch</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/hadi-mostafa-a97bb6365/">Connect on LinkedIn</a>
+</p>
