@@ -1,33 +1,31 @@
 <a href="https://hadi-mostafa-27.github.io/"><img src="./assets/beirut.svg" width="100%" alt="Hadi Mostafa · Computer engineering and AI research · Beirut, Lebanon" /></a>
 
 <p align="center">
-  <a href="https://hadi-mostafa-27.github.io/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/hadi-mostafa-a97bb6365/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://hadi-mostafa-27.github.io/Hadi-Mostafa-CV.pdf">Academic CV</a> &nbsp;·&nbsp;
-  <a href="https://hadi-mostafa-27.github.io/#contact">Contact</a>
+<a href="https://hadi-mostafa-27.github.io/"><img src="./assets/portfolio.svg" width="130" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/hadi-mostafa-a97bb6365/"><img src="./assets/network.svg" width="130" alt="LinkedIn" /></a>
+<a href="https://hadi-mostafa-27.github.io/Hadi-Mostafa-CV.pdf"><img src="./assets/cv.svg" width="130" alt="Academic CV" /></a>
+<a href="https://hadi-mostafa-27.github.io/#contact"><img src="./assets/contact.svg" width="130" alt="Contact" /></a>
 </p>
 
-I’m **Hadi**, a computer engineering student at **Beirut Arab University**. I study federated learning for medical imaging and build computer vision prototypes with embedded hardware.
+I’m **Hadi**, a computer engineering student at **Beirut Arab University**. I study how hospitals can train medical imaging models together while keeping scans local. I also build computer vision systems that run on everyday hardware.
 
 ## <img src="./assets/papers.svg" width="29" alt="" /> Research
 
-My coauthors and I published two papers at **IEEE ICONET 2026**.
+My coauthors and I published these two studies at **IEEE ICONET 2026**.
 
 <table>
 <tr>
-<td width="28%"><a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><img src="./assets/federated.webp" width="100%" alt="Illustration of lungs and a distributed network" /></a></td>
-<td>
-<strong>Federated learning for pneumonia detection</strong>
-<p>Can hospitals train a shared model while keeping X-rays local? We compared FedAvg and FedProx across simulated hospitals. Training together outperformed training at each hospital alone.</p>
-<a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><strong>Read paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/health-ai-federated-learning-client">Code</a>
+<td width="50%" valign="top">
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><img src="./assets/hospitals.svg" width="100%" alt="Two hospitals exchange model updates across the bay." /></a>
+<p><strong><a href="https://doi.org/10.1109/ICONET71383.2026.11794795">Federated learning for chest X-rays</a></strong></p>
+<p>In our FedAvg and FedProx study, simulated hospitals detected pneumonia more accurately together than alone. Each site kept its own X-rays.</p>
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794795"><strong>Paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/health-ai-federated-learning-client">Code</a>
 </td>
-</tr>
-<tr>
-<td width="28%"><a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><img src="./assets/engage.webp" width="100%" alt="Illustration of gaze tracking landmarks" /></a></td>
-<td>
-<strong>EngageSense AI</strong>
-<p>We used head pose and gaze to estimate visible signs of engagement. Our rules matched human labels on <strong>82.2% of 1,000 frames</strong> and ran at about <strong>25 FPS</strong> on a CPU.</p>
-<a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><strong>Read paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/Student-Engagement-Detection-System-using-Head-pose-and-Eye-Gaze-">Code</a>
+<td width="50%" valign="top">
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><img src="./assets/gaze.svg" width="100%" alt="Eye landmarks trace gaze direction." /></a>
+<p><strong><a href="https://doi.org/10.1109/ICONET71383.2026.11794728">EngageSense AI</a></strong></p>
+<p>How much can head pose and gaze tell us about engagement? Our rules matched human labels on <strong>82.2% of 1,000 frames</strong> at about <strong>25 FPS</strong> on a CPU.</p>
+<a href="https://doi.org/10.1109/ICONET71383.2026.11794728"><strong>Paper</strong></a> &nbsp;·&nbsp; <a href="https://github.com/hadi-mostafa-27/Student-Engagement-Detection-System-using-Head-pose-and-Eye-Gaze-">Code</a>
 </td>
 </tr>
 </table>
@@ -38,19 +36,40 @@ My coauthors and I published two papers at **IEEE ICONET 2026**.
 
 **[VisuLang](https://hadi-mostafa-27.github.io/VisuLang-a-visual-compiler-prototype-/)** is a visual compiler for MiniLang. Change `5` to `42` in the first line, click **Compile & Run**, then open **Tokens** to see how the lexer reads your edit. [View source](https://github.com/hadi-mostafa-27/VisuLang-a-visual-compiler-prototype-)
 
-| Project | What it does |
-| :--- | :--- |
-| **[DriveSafe](https://github.com/hadi-mostafa-27/DriveSafe)** | Detects phone use, prolonged eye closure and changes in head pose. MQTT sends alerts to an ESP32 that drives a buzzer and LED. |
-| **[SignBridge](https://github.com/hadi-mostafa-27/SignBridge)** | Turns ASL fingerspelling into text and matches spoken or typed words to a library of sign clips. |
-| **[CogniCheck](https://github.com/hadi-mostafa-27/cognicheck)** | Flags contradictory memories in conversations with AI game characters and measures how often a language model needs to intervene. |
-| **[Smart Door](https://github.com/hadi-mostafa-27/Smart-Door-Security-System)** | Uses OpenCV and an ESP8266 to notify you on Telegram when someone arrives at the door. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/hadi-mostafa-27/DriveSafe"><img src="./assets/corniche.svg" width="100%" alt="A drive along the Corniche at sunset." /></a>
+<p><strong><a href="https://github.com/hadi-mostafa-27/DriveSafe">DriveSafe</a></strong></p>
+<p>A webcam detects phone use and prolonged eye closure. An ESP32 triggers a buzzer and LED.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/hadi-mostafa-27/SignBridge"><img src="./assets/signs.svg" width="100%" alt="Hand landmarks and a speech waveform." /></a>
+<p><strong><a href="https://github.com/hadi-mostafa-27/SignBridge">SignBridge</a></strong></p>
+<p>Turns ASL fingerspelling into text and matches spoken or typed words to a library of sign clips.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/hadi-mostafa-27/Smart-Door-Security-System"><img src="./assets/doorway.svg" width="100%" alt="An arched doorway in Beirut with a glowing access panel." /></a>
+<p><strong><a href="https://github.com/hadi-mostafa-27/Smart-Door-Security-System">Smart Door</a></strong></p>
+<p>An ESP8266 and OpenCV detect visitors and send Telegram alerts for remote entry approval.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/hadi-mostafa-27/cognicheck"><img src="./assets/memory.svg" width="100%" alt="A game character remembers the same lock as both open and closed." /></a>
+<p><strong><a href="https://github.com/hadi-mostafa-27/cognicheck">CogniCheck</a></strong></p>
+<p>Uses rules and semantic similarity to spot contradictions in AI game characters’ memories.</p>
+</td>
+</tr>
+</table>
 
-**[Explore all 17 projects ↗](https://hadi-mostafa-27.github.io/#projects)**
+<p align="center"><a href="https://hadi-mostafa-27.github.io/#projects"><strong>Explore all 17 projects on my portfolio →</strong></a></p>
 
 ## <img src="./assets/experience.svg" width="28" alt="" /> Experience
 
-- **Huawei Lebanon · AI and security intern, 2026** — Completed Huawei ICT Academy’s HCIA-AI and HCIA-Security courses in machine learning and network security.
-- **Beirut Arab University · Research intern, 2025** — Co-developed a healthcare digital twin for three simulated hospitals. I added interactive 3D organ models and an AI assistant that answers questions about patient records.
+**Huawei Lebanon** · AI and security intern · 2026<br />I completed Huawei ICT Academy’s HCIA-AI and HCIA-Security courses in machine learning and network security.
+
+**Beirut Arab University** · Research intern · 2025<br />I co-developed a healthcare digital twin for three simulated hospitals. I integrated interactive 3D organ models and connected an AI assistant to the simulated records.
 
 <details>
 <summary><strong>Tools I use</strong></summary>
@@ -72,6 +91,35 @@ My coauthors and I published two papers at **IEEE ICONET 2026**.
 - [AI for Good](https://www.coursera.org/account/accomplishments/specialization/certificate/8M146F0A162S) · DeepLearning.AI
 
 [See all credentials on LinkedIn](https://www.linkedin.com/in/hadi-mostafa-a97bb6365/details/certifications/)
+
+</details>
+
+<img src="./assets/night.svg" alt="Beirut after dark · A bonus level at the lighthouse with Mishmish the cat" width="100%" />
+
+**Can you catch a false memory?** A 30-second puzzle inspired by [CogniCheck](https://github.com/hadi-mostafa-27/cognicheck).
+
+Mishmish, the lighthouse cat, remembers the door staying shut from **21:00 to 21:20**. Three clips show the door opening, but the camera clock runs **seven minutes fast**. Which timestamp proves him wrong?
+
+<details>
+<summary><strong>Clip A · 21:05</strong></summary>
+
+That’s **20:58** on the lighthouse clock. The door could have closed before Mishmish started watching. Try another clip.
+
+</details>
+
+<details>
+<summary><strong>Clip B · 21:16</strong></summary>
+
+The door opened at **21:09**, right in the middle of his watch. You caught the contradiction!
+
+<img src="./assets/sardine.svg" alt="Case closed! One sardine for Mishmish." width="318" />
+
+</details>
+
+<details>
+<summary><strong>Clip C · 21:28</strong></summary>
+
+The door opened at **21:21**, one minute after his watch ended. His story still holds for this clip.
 
 </details>
 
